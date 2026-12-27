@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PRNT876N56.com.wochenteller.app"],
+        "components": [{ "/": "/m/*", "comment": "Sample menus from videos" }]
+      }
+    ]
+  }
+}

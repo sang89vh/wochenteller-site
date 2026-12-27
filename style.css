@@ -1,0 +1,83 @@
+/* Colours are the asset catalog of the app. No build step, no web fonts. */
+:root {
+  --paper: #fbf7f0;
+  --card: #ffffff;
+  --ink: #2a221c;
+  --quiet: #6a5f55;
+  --line: #e6ddd0;
+  --accent: #8a2846;
+  --on-accent: #ffffff;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17130f;
+    --card: #241f1a;
+    --ink: #f4ede4;
+    --quiet: #b9ada0;
+    --line: #3d362f;
+    --accent: #f08faa;
+    --on-accent: #2a0d16;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0 auto;
+  padding: 0 max(20px, env(safe-area-inset-left));
+  max-width: 44rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+
+a { color: var(--accent); text-underline-offset: 0.15em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 20px; top: 12px; padding: 8px 12px; background: var(--card); }
+
+header { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
+header a { padding: 10px 0; }
+.brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+h1 { margin: 0 0 16px; font-size: clamp(1.9rem, 6.5vw, 2.9rem); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { margin: 40px 0 8px; font-size: 1.25rem; line-height: 1.3; }
+article h1 { margin-top: 24px; font-size: 2rem; }
+.hero { padding: 40px 0 24px; }
+.lead { margin: 0 0 28px; font-size: 1.1875rem; max-width: 36rem; }
+.note { color: var(--quiet); font-size: 0.9375rem; }
+li { margin: 6px 0; }
+dt { font-weight: 600; margin-top: 20px; }
+dd { margin: 2px 0 0; }
+
+.button {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 14px 24px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.soon { background: none; color: var(--quiet); box-shadow: inset 0 0 0 1px var(--line); }
+
+/* The amount is what the video promised, so it is the largest thing after the title. */
+.facts { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); overflow: hidden; }
+.facts div { padding: 16px 20px; }
+.facts dt { margin: 0; color: var(--quiet); font-size: 0.9375rem; font-weight: 400; }
+.facts dd { font-weight: 600; }
+.facts .amount { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
+.facts .amount dd { font-size: 3rem; line-height: 1.1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+
+.draft { margin: 24px 0; padding: 12px 16px; border: 2px dashed var(--accent); border-radius: 12px; font-weight: 600; }
+
+footer { margin-top: 64px; padding: 24px 0 48px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 0.9375rem; }
+footer ul { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0; padding: 0; list-style: none; }
+footer li a { display: inline-block; padding: 8px 0; }
