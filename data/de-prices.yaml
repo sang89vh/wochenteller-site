@@ -1,0 +1,380 @@
+# Written by tools/open_prices.py; do not edit. price_sources.yaml names the record behind every price.
+# Contains information from Open Prices (https://prices.openfoodfacts.org), made available under the Open Database
+# License 1.0. This table is available under the same license.
+# size is in the base unit of the ingredient, price in cents. "other" is used for a supermarket without a price.
+updatedMonth: "2026-12"
+offers:
+  onion:
+    aldi: {size: 1500, price: 119}
+    edeka: {size: 2000, price: 149}
+    other: {size: 1500, price: 119}
+  garlic:
+    rewe: {size: 17, price: 88}
+    edeka: {size: 10, price: 77}
+    other: {size: 25, price: 149}
+  carrot:
+    aldi: {size: 1000, price: 159}
+    lidl: {size: 1000, price: 169}
+    rewe: {size: 1500, price: 129}
+    edeka: {size: 750, price: 149}
+    other: {size: 1000, price: 159}
+  potato:
+    lidl: {size: 2500, price: 369}
+    other: {size: 2500, price: 369}
+  sweet-potato:
+    aldi: {size: 1000, price: 189}
+    other: {size: 1000, price: 189}
+  bell-pepper:
+    aldi: {size: 500, price: 149}
+    edeka: {size: 500, price: 139}
+    other: {size: 500, price: 149}
+  tomato:
+    aldi: {size: 500, price: 199}
+    lidl: {size: 500, price: 100}
+    rewe: {size: 500, price: 100}
+    other: {size: 500, price: 150}
+  cherry-tomato:
+    aldi: {size: 500, price: 189}
+    lidl: {size: 500, price: 249}
+    rewe: {size: 250, price: 75}
+    edeka: {size: 500, price: 249}
+    other: {size: 500, price: 189}
+  zucchini:
+    aldi: {size: 500, price: 60}
+    lidl: {size: 500, price: 50}
+    rewe: {size: 500, price: 50}
+    other: {size: 500, price: 60}
+  eggplant:
+    aldi: {size: 300, price: 59}
+    other: {size: 300, price: 59}
+  broccoli:
+    aldi: {size: 500, price: 149}
+    rewe: {size: 500, price: 149}
+    edeka: {size: 500, price: 125}
+    other: {size: 500, price: 149}
+  cauliflower:
+    aldi: {size: 800, price: 179}
+    edeka: {size: 800, price: 199}
+    other: {size: 800, price: 179}
+  mushroom:
+    aldi: {size: 400, price: 189}
+    rewe: {size: 400, price: 199}
+    edeka: {size: 400, price: 169}
+    other: {size: 400, price: 189}
+  leek:
+    other: {size: 250, price: 99}
+  celery-stalk:
+    aldi: {size: 500, price: 111}
+    lidl: {size: 500, price: 99}
+    other: {size: 500, price: 111}
+  white-cabbage:
+    other: {size: 1000, price: 149}
+  pumpkin:
+    other: {size: 1000, price: 99}
+  cucumber:
+    aldi: {size: 400, price: 79}
+    lidl: {size: 400, price: 69}
+    rewe: {size: 400, price: 95}
+    edeka: {size: 400, price: 55}
+    other: {size: 400, price: 69}
+  lettuce:
+    other: {size: 366, price: 149}
+  spring-onion:
+    aldi: {size: 150, price: 49}
+    lidl: {size: 150, price: 49}
+    other: {size: 150, price: 49}
+  beetroot:
+    other: {size: 500, price: 129}
+  avocado:
+    lidl: {size: 1, price: 99}
+    rewe: {size: 2, price: 179}
+    edeka: {size: 2, price: 111}
+    other: {size: 1, price: 99}
+  ginger:
+    aldi: {size: 100, price: 49}
+    lidl: {size: 100, price: 49}
+    other: {size: 100, price: 49}
+  lemon:
+    other: {size: 4, price: 139}
+  apple:
+    aldi: {size: 1000, price: 139}
+    lidl: {size: 1000, price: 199}
+    rewe: {size: 1000, price: 169}
+    other: {size: 2000, price: 299}
+  parsley:
+    other: {size: 40, price: 99}
+  chives:
+    other: {size: 75, price: 199}
+  chicken-breast:
+    rewe: {size: 400, price: 599}
+    other: {size: 400, price: 599}
+  turkey-breast:
+    edeka: {size: 450, price: 849}
+    other: {size: 450, price: 849}
+  ground-beef:
+    rewe: {size: 500, price: 649}
+    edeka: {size: 400, price: 649}
+    other: {size: 500, price: 649}
+  ground-mixed:
+    other: {size: 500, price: 499}
+  pork-schnitzel:
+    edeka: {size: 300, price: 160}
+    other: {size: 400, price: 249}
+  pork-goulash:
+    edeka: {size: 500, price: 399}
+    other: {size: 500, price: 399}
+  bratwurst:
+    lidl: {size: 400, price: 289}
+    edeka: {size: 400, price: 349}
+    other: {size: 500, price: 379}
+  ham-cubes:
+    other: {size: 150, price: 179}
+  salmon-fillet:
+    other: {size: 500, price: 999}
+  smoked-salmon:
+    lidl: {size: 100, price: 329}
+    other: {size: 150, price: 499}
+  pollock-frozen:
+    other: {size: 200, price: 329}
+  shrimp-frozen:
+    rewe: {size: 450, price: 799}
+    other: {size: 450, price: 799}
+  fish-fingers:
+    lidl: {size: 450, price: 269}
+    other: {size: 450, price: 269}
+  tuna-canned:
+    lidl: {size: 150, price: 129}
+    rewe: {size: 195, price: 129}
+    other: {size: 150, price: 129}
+  egg:
+    aldi: {size: 10, price: 239}
+    other: {size: 10, price: 249}
+  milk:
+    aldi: {size: 1000, price: 119}
+    lidl: {size: 1000, price: 95}
+    rewe: {size: 1000, price: 94}
+    edeka: {size: 1000, price: 109}
+    other: {size: 1000, price: 95}
+  butter:
+    aldi: {size: 250, price: 105}
+    lidl: {size: 250, price: 105}
+    edeka: {size: 250, price: 99}
+    other: {size: 250, price: 105}
+  cooking-cream:
+    rewe: {size: 250, price: 89}
+    other: {size: 250, price: 89}
+  sour-cream:
+    other: {size: 200, price: 129}
+  quark:
+    aldi: {size: 500, price: 99}
+    other: {size: 500, price: 119}
+  yogurt:
+    lidl: {size: 500, price: 115}
+    rewe: {size: 1000, price: 179}
+    edeka: {size: 500, price: 100}
+    other: {size: 500, price: 115}
+  cream-cheese:
+    lidl: {size: 300, price: 159}
+    rewe: {size: 300, price: 159}
+    other: {size: 300, price: 159}
+  mozzarella:
+    rewe: {size: 200, price: 85}
+    other: {size: 200, price: 85}
+  gouda:
+    other: {size: 250, price: 179}
+  white-cheese:
+    aldi: {size: 200, price: 149}
+    lidl: {size: 250, price: 199}
+    edeka: {size: 250, price: 189}
+    other: {size: 250, price: 189}
+  halloumi:
+    aldi: {size: 225, price: 249}
+    other: {size: 225, price: 269}
+  parmesan:
+    lidl: {size: 200, price: 495}
+    rewe: {size: 150, price: 449}
+    other: {size: 200, price: 499}
+  tofu:
+    rewe: {size: 400, price: 229}
+    other: {size: 180, price: 149}
+  smoked-tofu:
+    aldi: {size: 360, price: 229}
+    rewe: {size: 350, price: 229}
+    edeka: {size: 350, price: 229}
+    other: {size: 350, price: 229}
+  spaetzle:
+    rewe: {size: 500, price: 169}
+    edeka: {size: 500, price: 150}
+    other: {size: 500, price: 189}
+  gnocchi:
+    other: {size: 600, price: 199}
+  tarte-dough:
+    other: {size: 340, price: 249}
+  soy-drink:
+    rewe: {size: 1000, price: 95}
+    other: {size: 1000, price: 95}
+  oat-cream:
+    lidl: {size: 250, price: 85}
+    rewe: {size: 200, price: 75}
+    other: {size: 200, price: 75}
+  spaghetti:
+    edeka: {size: 500, price: 77}
+    other: {size: 500, price: 79}
+  wholegrain-pasta:
+    aldi: {size: 500, price: 85}
+    lidl: {size: 500, price: 85}
+    other: {size: 500, price: 85}
+  rice:
+    other: {size: 500, price: 199}
+  couscous:
+    edeka: {size: 500, price: 279}
+    other: {size: 500, price: 279}
+  polenta:
+    rewe: {size: 500, price: 249}
+    other: {size: 500, price: 249}
+  rolled-oats:
+    rewe: {size: 1000, price: 129}
+    edeka: {size: 500, price: 69}
+    other: {size: 1000, price: 129}
+  flour:
+    rewe: {size: 1000, price: 59}
+    other: {size: 1000, price: 59}
+  breadcrumbs:
+    other: {size: 1000, price: 159}
+  cornstarch:
+    edeka: {size: 400, price: 89}
+    other: {size: 400, price: 89}
+  red-lentils:
+    other: {size: 500, price: 119}
+  brown-lentils:
+    other: {size: 500, price: 119}
+  chickpeas:
+    aldi: {size: 265, price: 59}
+    rewe: {size: 265, price: 59}
+    other: {size: 265, price: 59}
+  kidney-beans:
+    aldi: {size: 255, price: 69}
+    other: {size: 255, price: 69}
+  white-beans:
+    rewe: {size: 240, price: 149}
+    other: {size: 240, price: 149}
+  corn:
+    aldi: {size: 340, price: 89}
+    edeka: {size: 265, price: 89}
+    other: {size: 265, price: 89}
+  sauerkraut:
+    edeka: {size: 500, price: 79}
+    other: {size: 400, price: 199}
+  olives:
+    other: {size: 110, price: 129}
+  chopped-tomatoes:
+    aldi: {size: 400, price: 59}
+    rewe: {size: 400, price: 59}
+    other: {size: 400, price: 59}
+  passata:
+    other: {size: 500, price: 69}
+  tomato-paste:
+    aldi: {size: 200, price: 95}
+    lidl: {size: 200, price: 95}
+    other: {size: 200, price: 95}
+  coconut-milk:
+    aldi: {size: 400, price: 119}
+    rewe: {size: 400, price: 119}
+    edeka: {size: 400, price: 149}
+    other: {size: 400, price: 119}
+  vegetable-broth:
+    other: {size: 126, price: 139}
+  soy-sauce:
+    rewe: {size: 250, price: 299}
+    other: {size: 250, price: 299}
+  mustard:
+    aldi: {size: 250, price: 59}
+    lidl: {size: 265, price: 59}
+    other: {size: 250, price: 59}
+  vinegar:
+    other: {size: 900, price: 169}
+  curry-paste:
+    rewe: {size: 50, price: 99}
+    other: {size: 50, price: 99}
+  peanut-butter:
+    edeka: {size: 350, price: 175}
+    other: {size: 340, price: 175}
+  tahini:
+    lidl: {size: 350, price: 229}
+    other: {size: 350, price: 229}
+  cashews:
+    edeka: {size: 150, price: 249}
+    other: {size: 200, price: 299}
+  walnuts:
+    aldi: {size: 200, price: 219}
+    rewe: {size: 200, price: 299}
+    edeka: {size: 200, price: 219}
+    other: {size: 200, price: 299}
+  almonds:
+    aldi: {size: 200, price: 229}
+    rewe: {size: 200, price: 299}
+    other: {size: 200, price: 299}
+  hazelnuts:
+    aldi: {size: 200, price: 299}
+    edeka: {size: 200, price: 299}
+    other: {size: 200, price: 299}
+  sunflower-seeds:
+    other: {size: 400, price: 119}
+  soy-mince:
+    rewe: {size: 150, price: 185}
+    other: {size: 150, price: 185}
+  honey:
+    aldi: {size: 500, price: 269}
+    edeka: {size: 500, price: 245}
+    other: {size: 500, price: 269}
+  wheat-tortilla:
+    other: {size: 6, price: 119}
+  burger-bun:
+    aldi: {size: 4, price: 99}
+    other: {size: 4, price: 99}
+  wholegrain-bread:
+    lidl: {size: 500, price: 89}
+    other: {size: 1000, price: 249}
+  spinach-frozen:
+    rewe: {size: 450, price: 249}
+    other: {size: 450, price: 249}
+  peas-frozen:
+    other: {size: 500, price: 219}
+  green-beans-frozen:
+    aldi: {size: 455, price: 119}
+    edeka: {size: 455, price: 119}
+    other: {size: 455, price: 119}
+  salt:
+    other: {size: 500, price: 69}
+  pepper:
+    aldi: {size: 50, price: 79}
+    other: {size: 50, price: 79}
+  rapeseed-oil:
+    aldi: {size: 1000, price: 149}
+    other: {size: 1000, price: 149}
+  olive-oil:
+    aldi: {size: 1000, price: 799}
+    rewe: {size: 750, price: 695}
+    edeka: {size: 750, price: 599}
+    other: {size: 750, price: 695}
+  sugar:
+    rewe: {size: 1000, price: 99}
+    other: {size: 1000, price: 99}
+  paprika-powder:
+    lidl: {size: 50, price: 85}
+    rewe: {size: 39, price: 199}
+    other: {size: 39, price: 199}
+  curry-powder:
+    other: {size: 39, price: 199}
+  cumin:
+    other: {size: 50, price: 85}
+  caraway:
+    other: {size: 50, price: 85}
+  oregano:
+    other: {size: 30, price: 249}
+  chili-flakes:
+    lidl: {size: 40, price: 85}
+    rewe: {size: 30, price: 249}
+    other: {size: 30, price: 249}
+  nutmeg:
+    other: {size: 50, price: 279}

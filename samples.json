@@ -1,1 +1,194 @@
-{}
+{
+ "aldi-01": {
+  "budget": 45,
+  "days": 5,
+  "market": "de",
+  "persons": 2,
+  "store": "aldi",
+  "title": "5 Abendessen für 2 Personen, 45 €"
+ },
+ "aldi-02": {
+  "budget": 90,
+  "days": 5,
+  "market": "de",
+  "persons": 4,
+  "store": "aldi",
+  "title": "5 Familienessen für 4 Personen, 90 €"
+ },
+ "aldi-03": {
+  "budget": 30,
+  "days": 3,
+  "market": "de",
+  "persons": 1,
+  "store": "aldi",
+  "title": "3 schnelle Abendessen für 1 Person, 30 €"
+ },
+ "bachhoaxanh-01": {
+  "budget": 1250000,
+  "days": 7,
+  "market": "vn",
+  "persons": 4,
+  "store": "bachHoaXanh",
+  "title": "7 bữa tối cho 4 người, 1.250.000đ"
+ },
+ "bachhoaxanh-02": {
+  "budget": 750000,
+  "days": 5,
+  "market": "vn",
+  "persons": 2,
+  "store": "bachHoaXanh",
+  "title": "5 bữa tối nhanh cho 2 người, 750.000đ"
+ },
+ "bachhoaxanh-03": {
+  "budget": 550000,
+  "days": 4,
+  "market": "vn",
+  "persons": 2,
+  "store": "bachHoaXanh",
+  "title": "4 bữa nhẹ bụng cho 2 người, 550.000đ"
+ },
+ "coopmart-01": {
+  "budget": 850000,
+  "days": 5,
+  "market": "vn",
+  "persons": 3,
+  "store": "coopmart",
+  "title": "5 bữa cơm miền Nam cho 3 người, 850.000đ"
+ },
+ "coopmart-02": {
+  "budget": 500000,
+  "days": 5,
+  "market": "vn",
+  "persons": 2,
+  "store": "coopmart",
+  "title": "5 bữa chay cho 2 người, 500.000đ"
+ },
+ "coopmart-03": {
+  "budget": 650000,
+  "days": 3,
+  "market": "vn",
+  "persons": 2,
+  "store": "coopmart",
+  "title": "3 bữa no lâu cho 2 người, 650.000đ"
+ },
+ "edeka-01": {
+  "budget": 60,
+  "days": 5,
+  "market": "de",
+  "persons": 3,
+  "store": "edeka",
+  "title": "5 Abendessen für 3 Personen, 60 €"
+ },
+ "edeka-02": {
+  "budget": 55,
+  "days": 4,
+  "market": "de",
+  "persons": 2,
+  "store": "edeka",
+  "title": "4 kräftige Abendessen für 2 Personen, 55 €"
+ },
+ "edeka-03": {
+  "budget": 60,
+  "days": 5,
+  "market": "de",
+  "persons": 2,
+  "store": "edeka",
+  "title": "5 schnelle Abendessen für 2 Personen, 60 €"
+ },
+ "go-01": {
+  "budget": 750000,
+  "days": 5,
+  "market": "vn",
+  "persons": 2,
+  "store": "go",
+  "title": "5 bữa giàu đạm cho 2 người, 750.000đ"
+ },
+ "go-02": {
+  "budget": 1000000,
+  "days": 5,
+  "market": "vn",
+  "persons": 4,
+  "store": "go",
+  "title": "5 bữa bún, phở, miến cho 4 người, 1.000.000đ"
+ },
+ "go-03": {
+  "budget": 900000,
+  "days": 4,
+  "market": "vn",
+  "persons": 3,
+  "store": "go",
+  "title": "4 bữa cuối tuần cho 3 người, 900.000đ"
+ },
+ "lidl-01": {
+  "budget": 45,
+  "days": 4,
+  "market": "de",
+  "persons": 3,
+  "store": "lidl",
+  "title": "4 Abendessen für 3 Personen, 45 €"
+ },
+ "lidl-02": {
+  "budget": 55,
+  "days": 5,
+  "market": "de",
+  "persons": 2,
+  "store": "lidl",
+  "title": "5 Abendessen mit viel Protein für 2 Personen, 55 €"
+ },
+ "lidl-03": {
+  "budget": 40,
+  "days": 5,
+  "market": "de",
+  "persons": 2,
+  "store": "lidl",
+  "title": "5 vegane Abendessen für 2 Personen, 40 €"
+ },
+ "rewe-01": {
+  "budget": 110,
+  "days": 7,
+  "market": "de",
+  "persons": 4,
+  "store": "rewe",
+  "title": "7 Familienessen für 4 Personen, 110 €"
+ },
+ "rewe-02": {
+  "budget": 35,
+  "days": 3,
+  "market": "de",
+  "persons": 2,
+  "store": "rewe",
+  "title": "3 leichte Abendessen für 2 Personen, 35 €"
+ },
+ "rewe-03": {
+  "budget": 50,
+  "days": 5,
+  "market": "de",
+  "persons": 2,
+  "store": "rewe",
+  "title": "5 vegetarische Abendessen für 2 Personen, 50 €"
+ },
+ "winmart-01": {
+  "budget": 1000000,
+  "days": 5,
+  "market": "vn",
+  "persons": 4,
+  "store": "winmart",
+  "title": "5 bữa cơm nhà cho 4 người, 1.000.000đ"
+ },
+ "winmart-02": {
+  "budget": 650000,
+  "days": 5,
+  "market": "vn",
+  "persons": 2,
+  "store": "winmart",
+  "title": "5 bữa tối cho 2 người, 650.000đ"
+ },
+ "winmart-03": {
+  "budget": 500000,
+  "days": 3,
+  "market": "vn",
+  "persons": 1,
+  "store": "winmart",
+  "title": "3 bữa tối nhanh cho 1 người, 500.000đ"
+ }
+}

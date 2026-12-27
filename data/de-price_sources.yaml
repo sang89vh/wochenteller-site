@@ -1,0 +1,376 @@
+# Written by tools/open_prices.py; do not edit. The shop record behind every price in prices.yaml.
+# Open Prices, Open Database License 1.0. chain: where the price was seen.
+onion:
+  aldi: {"size": 1500, "price": 119, "product": "Speisezwiebel", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266571"}
+  edeka: {"size": 2000, "price": 149, "product": "Speisezwiebel, Kl. II", "chain": "edeka", "date": "2025-11-28", "record": "https://prices.openfoodfacts.org/prices/168148"}
+  other: {"size": 1500, "price": 119, "product": "Speisezwiebel", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266571"}
+garlic:
+  rewe: {"size": 17, "price": 88, "product": "Knoblauch", "chain": "rewe", "date": "2026-08-29", "record": "https://prices.openfoodfacts.org/prices/323023"}
+  edeka: {"size": 10, "price": 77, "product": "en:garlic", "chain": "edeka", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/160145"}
+  other: {"size": 25, "price": 149, "product": "Bio-Knoblauch", "chain": "bayern", "date": "2026-05-18", "record": "https://prices.openfoodfacts.org/prices/277977"}
+carrot:
+  aldi: {"size": 1000, "price": 159, "product": "Karotten", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266587"}
+  lidl: {"size": 1000, "price": 169, "product": "Möhren Deutsche Klasse 1", "chain": "lidl", "date": "2026-08-22", "record": "https://prices.openfoodfacts.org/prices/315664"}
+  rewe: {"size": 1500, "price": 129, "product": "Karotten", "chain": "rewe", "date": "2025-07-10", "record": "https://prices.openfoodfacts.org/prices/124936"}
+  edeka: {"size": 750, "price": 149, "product": "Karotten", "chain": "edeka", "date": "2026-06-20", "record": "https://prices.openfoodfacts.org/prices/288141"}
+  other: {"size": 1000, "price": 159, "product": "Karotten", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266587"}
+potato:
+  lidl: {"size": 2500, "price": 369, "product": "Speisefrühkartoffeln vorwiegend festkochend", "chain": "lidl", "date": "2025-06-28", "record": "https://prices.openfoodfacts.org/prices/122860"}
+  other: {"size": 2500, "price": 369, "product": "Speisefrühkartoffeln vorwiegend festkochend", "chain": "lidl", "date": "2025-06-28", "record": "https://prices.openfoodfacts.org/prices/122860"}
+sweet-potato:
+  aldi: {"size": 1000, "price": 189, "product": "Süßkartoffeln", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163475"}
+  other: {"size": 1000, "price": 189, "product": "Süßkartoffeln", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163475"}
+bell-pepper:
+  aldi: {"size": 500, "price": 149, "product": "Paprika rot", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163469"}
+  edeka: {"size": 500, "price": 139, "product": "Paprika Rot", "chain": "edeka", "date": "2025-08-16", "record": "https://prices.openfoodfacts.org/prices/133827"}
+  other: {"size": 500, "price": 149, "product": "Paprika rot", "chain": "kaufland", "date": "2025-07-17", "record": "https://prices.openfoodfacts.org/prices/126507"}
+tomato:
+  aldi: {"size": 500, "price": 199, "product": "Romatomaten", "chain": "aldi", "date": "2026-05-07", "record": "https://prices.openfoodfacts.org/prices/272204"}
+  lidl: {"size": 500, "price": 100, "product": "en:tomatoes", "chain": "lidl", "date": "2025-10-27", "record": "https://prices.openfoodfacts.org/prices/155376"}
+  rewe: {"size": 500, "price": 100, "product": "RISPENTOMATE", "chain": "rewe", "date": "2026-08-21", "record": "https://prices.openfoodfacts.org/prices/314961"}
+  other: {"size": 500, "price": 150, "product": "Rispentomaten", "chain": "netto", "date": "2026-08-29", "record": "https://prices.openfoodfacts.org/prices/323055"}
+cherry-tomato:
+  aldi: {"size": 500, "price": 189, "product": "ALDI GEMÜSE Tasty Tom Mini-Rispentomaten 1.79€ 500g 1kg", "chain": "aldi", "date": "2025-09-27", "record": "https://prices.openfoodfacts.org/prices/141620"}
+  lidl: {"size": 500, "price": 249, "product": "Dattelcherrytomaten", "chain": "lidl", "date": "2025-08-21", "record": "https://prices.openfoodfacts.org/prices/134014"}
+  rewe: {"size": 250, "price": 75, "product": "Cherry-Roma Tomaten Klasse 1", "chain": "rewe", "date": "2026-07-30", "record": "https://prices.openfoodfacts.org/prices/301431"}
+  edeka: {"size": 500, "price": 249, "product": "Cherry Rispen Tomaten", "chain": "edeka", "date": "2025-07-16", "record": "https://prices.openfoodfacts.org/prices/126207"}
+  other: {"size": 500, "price": 189, "product": "ALDI GEMÜSE Tasty Tom Mini-Rispentomaten 1.79€ 500g 1kg", "chain": "aldi", "date": "2025-09-27", "record": "https://prices.openfoodfacts.org/prices/141620"}
+zucchini:
+  aldi: {"size": 500, "price": 60, "product": "Zucchini lose", "chain": "aldi", "date": "2026-08-14", "record": "https://prices.openfoodfacts.org/prices/309028"}
+  lidl: {"size": 500, "price": 50, "product": "Zucchini", "chain": "lidl", "date": "2026-09-07", "record": "https://prices.openfoodfacts.org/prices/326239"}
+  rewe: {"size": 500, "price": 50, "product": "en:zucchini", "chain": "rewe", "date": "2025-07-26", "record": "https://prices.openfoodfacts.org/prices/128868"}
+  other: {"size": 500, "price": 60, "product": "Zucchini lose GQB", "chain": "netto", "date": "2026-07-25", "record": "https://prices.openfoodfacts.org/prices/298155"}
+eggplant:
+  aldi: {"size": 300, "price": 59, "product": "Auberginen Stk", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163468"}
+  other: {"size": 300, "price": 59, "product": "Auberginen Stk", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163468"}
+broccoli:
+  aldi: {"size": 500, "price": 149, "product": "Brokkoli", "chain": "aldi", "date": "2025-11-27", "record": "https://prices.openfoodfacts.org/prices/167882"}
+  rewe: {"size": 500, "price": 149, "product": "Broccoli", "chain": "rewe", "date": "2026-08-17", "record": "https://prices.openfoodfacts.org/prices/311075"}
+  edeka: {"size": 500, "price": 125, "product": "en:broccoli", "chain": "edeka", "date": "2025-08-16", "record": "https://prices.openfoodfacts.org/prices/133825"}
+  other: {"size": 500, "price": 149, "product": "Brokkoli", "chain": "aldi", "date": "2025-11-27", "record": "https://prices.openfoodfacts.org/prices/167882"}
+cauliflower:
+  aldi: {"size": 800, "price": 179, "product": "Blumenkohl Stk", "chain": "aldi", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/160897"}
+  edeka: {"size": 800, "price": 199, "product": "Blumenkohl", "chain": "edeka", "date": "2026-05-29", "record": "https://prices.openfoodfacts.org/prices/278615"}
+  other: {"size": 800, "price": 179, "product": "Blumenkohl Stk", "chain": "aldi", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/160897"}
+mushroom:
+  aldi: {"size": 400, "price": 189, "product": "Champ Bio br. 250g", "chain": "aldi", "date": "2026-08-06", "record": "https://prices.openfoodfacts.org/prices/304778"}
+  rewe: {"size": 400, "price": 199, "product": "Champignons", "chain": "rewe", "date": "2025-09-20", "record": "https://prices.openfoodfacts.org/prices/139140"}
+  edeka: {"size": 400, "price": 169, "product": "Kulturchampignons weiss Kl.1 400g Schale 1.39€ 1kg 3.48€", "chain": "edeka", "date": "2025-08-29", "record": "https://prices.openfoodfacts.org/prices/136106"}
+  other: {"size": 400, "price": 189, "product": "Champ Bio br. 250g", "chain": "aldi", "date": "2026-08-06", "record": "https://prices.openfoodfacts.org/prices/304778"}
+leek:
+  other: {"size": 250, "price": 99, "product": "en:leeks", "chain": "netto", "date": "2025-10-13", "record": "https://prices.openfoodfacts.org/prices/150535"}
+celery-stalk:
+  aldi: {"size": 500, "price": 111, "product": "Staudensell. Stk", "chain": "aldi", "date": "2026-04-25", "record": "https://prices.openfoodfacts.org/prices/296804"}
+  lidl: {"size": 500, "price": 99, "product": "Stangensellerie", "chain": "lidl", "date": "2026-03-31", "record": "https://prices.openfoodfacts.org/prices/257434"}
+  other: {"size": 500, "price": 111, "product": "Staudensell. Stk", "chain": "aldi", "date": "2026-04-25", "record": "https://prices.openfoodfacts.org/prices/296804"}
+white-cabbage:
+  other: {"size": 1000, "price": 149, "product": "en:green-cabbage", "chain": "netto", "date": "2025-12-22", "record": "https://prices.openfoodfacts.org/prices/174859"}
+pumpkin:
+  other: {"size": 1000, "price": 99, "product": "en:pumpkins", "chain": "netto", "date": "2025-09-25", "record": "https://prices.openfoodfacts.org/prices/140908"}
+cucumber:
+  aldi: {"size": 400, "price": 79, "product": "Gurke Stk", "chain": "aldi", "date": "2026-08-14", "record": "https://prices.openfoodfacts.org/prices/309029"}
+  lidl: {"size": 400, "price": 69, "product": "Gurken", "chain": "lidl", "date": "2026-03-31", "record": "https://prices.openfoodfacts.org/prices/257437"}
+  rewe: {"size": 400, "price": 95, "product": "SALATGURKE", "chain": "rewe", "date": "2026-08-17", "record": "https://prices.openfoodfacts.org/prices/311088"}
+  edeka: {"size": 400, "price": 55, "product": "en:cucumbers", "chain": "edeka", "date": "2025-10-25", "record": "https://prices.openfoodfacts.org/prices/154600"}
+  other: {"size": 400, "price": 69, "product": "Salatgurken St", "chain": "kaufland", "date": "2026-05-16", "record": "https://prices.openfoodfacts.org/prices/281228"}
+lettuce:
+  other: {"size": 366, "price": 149, "product": "Mini Romana", "chain": "cap", "date": "2025-08-15", "record": "https://prices.openfoodfacts.org/prices/132517"}
+spring-onion:
+  aldi: {"size": 150, "price": 49, "product": "Lauchzwiebeln Stk", "chain": "aldi", "date": "2026-05-27", "record": "https://prices.openfoodfacts.org/prices/278589"}
+  lidl: {"size": 150, "price": 49, "product": "Lauchzwiebeln", "chain": "lidl", "date": "2026-01-28", "record": "https://prices.openfoodfacts.org/prices/193624"}
+  other: {"size": 150, "price": 49, "product": "Lauchzwiebeln Stk", "chain": "aldi", "date": "2026-05-27", "record": "https://prices.openfoodfacts.org/prices/278589"}
+beetroot:
+  other: {"size": 500, "price": 129, "product": "Rote Bete", "chain": "netto", "date": "2026-07-25", "record": "https://prices.openfoodfacts.org/prices/297226"}
+avocado:
+  lidl: {"size": 1, "price": 99, "product": "Avocado vorger.", "chain": "lidl", "date": "2026-04-09", "record": "https://prices.openfoodfacts.org/prices/263420"}
+  rewe: {"size": 2, "price": 179, "product": "Avocado", "chain": "rewe", "date": "2026-06-06", "record": "https://prices.openfoodfacts.org/prices/281394"}
+  edeka: {"size": 2, "price": 111, "product": "Avocado 2 Stück", "chain": "edeka", "date": "2025-11-07", "record": "https://prices.openfoodfacts.org/prices/159618"}
+  other: {"size": 1, "price": 99, "product": "Avocado vorger.", "chain": "lidl", "date": "2026-04-09", "record": "https://prices.openfoodfacts.org/prices/263420"}
+ginger:
+  aldi: {"size": 100, "price": 49, "product": "Ingwer Bio", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163456"}
+  lidl: {"size": 100, "price": 49, "product": "Ingwer Bio", "chain": "lidl", "date": "2025-12-29", "record": "https://prices.openfoodfacts.org/prices/175743"}
+  other: {"size": 100, "price": 49, "product": "Ingwer Bio", "chain": "lidl", "date": "2025-12-29", "record": "https://prices.openfoodfacts.org/prices/175743"}
+lemon:
+  other: {"size": 4, "price": 139, "product": "Zitronen", "chain": "netto", "date": "2026-01-13", "record": "https://prices.openfoodfacts.org/prices/184994"}
+apple:
+  aldi: {"size": 1000, "price": 139, "product": "Äpfel rot", "chain": "aldi", "date": "2025-10-18", "record": "https://prices.openfoodfacts.org/prices/153125"}
+  lidl: {"size": 1000, "price": 199, "product": "Apfel grün", "chain": "lidl", "date": "2026-08-25", "record": "https://prices.openfoodfacts.org/prices/318455"}
+  rewe: {"size": 1000, "price": 169, "product": "Äpfel rot", "chain": "rewe", "date": "2026-11-28", "record": "https://prices.openfoodfacts.org/prices/380496"}
+  other: {"size": 2000, "price": 299, "product": "Äpfel Elstar", "chain": "norma", "date": "2026-05-22", "record": "https://prices.openfoodfacts.org/prices/277401"}
+parsley:
+  other: {"size": 40, "price": 99, "product": "Blattpetersilie", "chain": "netto", "date": "2026-07-25", "record": "https://prices.openfoodfacts.org/prices/297225"}
+chives:
+  other: {"size": 75, "price": 199, "product": "Schnittlauch", "chain": "kaufland", "date": "2025-06-28", "record": "https://prices.openfoodfacts.org/prices/122742"}
+chicken-breast:
+  rewe: {"size": 400, "price": 599, "product": "Hähnchenbrust", "chain": "rewe", "date": "2025-11-24", "record": "https://prices.openfoodfacts.org/prices/167209"}
+  other: {"size": 400, "price": 599, "product": "Hähnchenbrust", "chain": "rewe", "date": "2025-11-24", "record": "https://prices.openfoodfacts.org/prices/167209"}
+turkey-breast:
+  edeka: {"size": 450, "price": 849, "product": "Puten Schnitzel", "chain": "edeka", "date": "2026-04-04", "record": "https://prices.openfoodfacts.org/prices/259523"}
+  other: {"size": 450, "price": 849, "product": "Puten Schnitzel", "chain": "edeka", "date": "2026-04-04", "record": "https://prices.openfoodfacts.org/prices/259523"}
+ground-beef:
+  rewe: {"size": 500, "price": 649, "product": "Rinderhackfleisch", "chain": "rewe", "date": "2025-10-18", "record": "https://prices.openfoodfacts.org/prices/152344"}
+  edeka: {"size": 400, "price": 649, "product": "Hackfleisch Rind zum Braten", "chain": "edeka", "date": "2026-09-19", "record": "https://prices.openfoodfacts.org/prices/332634"}
+  other: {"size": 500, "price": 649, "product": "Rinderhackfleisch", "chain": "rewe", "date": "2025-10-18", "record": "https://prices.openfoodfacts.org/prices/152344"}
+ground-mixed:
+  other: {"size": 500, "price": 499, "product": "Hackfleisch Gemischt", "chain": "netto", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/159707"}
+pork-schnitzel:
+  edeka: {"size": 300, "price": 160, "product": "Schweineschnitzel", "chain": "edeka", "date": "2025-12-23", "record": "https://prices.openfoodfacts.org/prices/182355"}
+  other: {"size": 400, "price": 249, "product": "Schweine Minutensteaks", "chain": "netto", "date": "2026-07-30", "record": "https://prices.openfoodfacts.org/prices/301424"}
+pork-goulash:
+  edeka: {"size": 500, "price": 399, "product": "Schweinegulasch", "chain": "edeka", "date": "2025-03-14", "record": "https://prices.openfoodfacts.org/prices/88500"}
+  other: {"size": 500, "price": 399, "product": "Schweinegulasch", "chain": "edeka", "date": "2025-03-14", "record": "https://prices.openfoodfacts.org/prices/88500"}
+bratwurst:
+  lidl: {"size": 400, "price": 289, "product": "Grobe Bratwurst", "chain": "lidl", "date": "2025-11-29", "record": "https://prices.openfoodfacts.org/prices/170757"}
+  edeka: {"size": 400, "price": 349, "product": "Stadionbratwurst", "chain": "edeka", "date": "2026-08-22", "record": "https://prices.openfoodfacts.org/prices/316229"}
+  other: {"size": 500, "price": 379, "product": "Thüringer Rostbratwurst, herzhaft-mittelfein", "chain": "bayern", "date": "2025-08-04", "record": "https://prices.openfoodfacts.org/prices/131550"}
+ham-cubes:
+  other: {"size": 150, "price": 179, "product": "Gourmet Schinkenwürfel", "chain": "netto", "date": "2026-10-19", "record": "https://prices.openfoodfacts.org/prices/350785"}
+salmon-fillet:
+  other: {"size": 500, "price": 999, "product": "Norwegische Lachsfiletportionen", "chain": "kaufland", "date": "2025-07-17", "record": "https://prices.openfoodfacts.org/prices/130776"}
+smoked-salmon:
+  lidl: {"size": 100, "price": 329, "product": "Pures Blau - Räucherlachs in Scheiben", "chain": "lidl", "date": "2025-10-25", "record": "https://prices.openfoodfacts.org/prices/154622"}
+  other: {"size": 150, "price": 499, "product": "Räucherlachs", "chain": "cap", "date": "2026-09-04", "record": "https://prices.openfoodfacts.org/prices/325431"}
+pollock-frozen:
+  other: {"size": 200, "price": 329, "product": "Alaska seelachs", "chain": "kaufland", "date": "2026-08-06", "record": "https://prices.openfoodfacts.org/prices/304637"}
+shrimp-frozen:
+  rewe: {"size": 450, "price": 799, "product": "White Tiger Garnelen", "chain": "rewe", "date": "2026-12-05", "record": "https://prices.openfoodfacts.org/prices/372542"}
+  other: {"size": 450, "price": 799, "product": "White Tiger Garnelen", "chain": "rewe", "date": "2026-12-05", "record": "https://prices.openfoodfacts.org/prices/372542"}
+fish-fingers:
+  lidl: {"size": 450, "price": 269, "product": "Fischstäbchen", "chain": "lidl", "date": "2025-07-05", "record": "https://prices.openfoodfacts.org/prices/124141"}
+  other: {"size": 450, "price": 269, "product": "Fischstäbchen", "chain": "lidl", "date": "2025-07-05", "record": "https://prices.openfoodfacts.org/prices/124141"}
+tuna-canned:
+  lidl: {"size": 150, "price": 129, "product": "Thunfisch im eigenen Saft", "chain": "lidl", "date": "2026-01-08", "record": "https://prices.openfoodfacts.org/prices/183315"}
+  rewe: {"size": 195, "price": 129, "product": "Thunfisch Filets in eigenem Saft", "chain": "rewe", "date": "2026-12-05", "record": "https://prices.openfoodfacts.org/prices/372556"}
+  other: {"size": 150, "price": 129, "product": "Thunfisch (in Saft)", "chain": "kaufland", "date": "2025-12-20", "record": "https://prices.openfoodfacts.org/prices/174350"}
+egg:
+  aldi: {"size": 10, "price": 239, "product": "Frische Eier aus Freilandhaltung", "chain": "aldi", "date": "2025-10-07", "record": "https://prices.openfoodfacts.org/prices/147514"}
+  other: {"size": 10, "price": 249, "product": "Eier aus Bodenhaltung", "chain": "kaufland", "date": "2026-08-11", "record": "https://prices.openfoodfacts.org/prices/307734"}
+milk:
+  aldi: {"size": 1000, "price": 119, "product": "Frische bayerische Bauernmilch, 3,8 % Fett", "chain": "aldi", "date": "2026-08-31", "record": "https://prices.openfoodfacts.org/prices/323897"}
+  lidl: {"size": 1000, "price": 95, "product": "Vollmilch", "chain": "lidl", "date": "2026-06-02", "record": "https://prices.openfoodfacts.org/prices/280170"}
+  rewe: {"size": 1000, "price": 94, "product": "frische Vollmilch 3,5%", "chain": "rewe", "date": "2026-09-18", "record": "https://prices.openfoodfacts.org/prices/332511"}
+  edeka: {"size": 1000, "price": 109, "product": "Frische Vollmilch 3,5 % Fett", "chain": "edeka", "date": "2025-08-16", "record": "https://prices.openfoodfacts.org/prices/133830"}
+  other: {"size": 1000, "price": 95, "product": "Frische Vollmilch, 3,5 % Fett", "chain": "norma", "date": "2026-10-23", "record": "https://prices.openfoodfacts.org/prices/353164"}
+butter:
+  aldi: {"size": 250, "price": 105, "product": "Deutsche Markenbutter", "chain": "aldi", "date": "2026-08-31", "record": "https://prices.openfoodfacts.org/prices/323906"}
+  lidl: {"size": 250, "price": 105, "product": "Süßrahmbutter", "chain": "lidl", "date": "2026-09-07", "record": "https://prices.openfoodfacts.org/prices/326244"}
+  edeka: {"size": 250, "price": 99, "product": "Deutsche Markenbutter  -  mildgesäuert", "chain": "edeka", "date": "2025-12-23", "record": "https://prices.openfoodfacts.org/prices/175065"}
+  other: {"size": 250, "price": 105, "product": "Deutsche Markenbutter", "chain": "netto", "date": "2026-07-16", "record": "https://prices.openfoodfacts.org/prices/293763"}
+cooking-cream:
+  rewe: {"size": 250, "price": 89, "product": "leichte Kochcreme", "chain": "rewe", "date": "2026-08-21", "record": "https://prices.openfoodfacts.org/prices/314977"}
+  other: {"size": 250, "price": 89, "product": "leichte Kochcreme", "chain": "rewe", "date": "2026-08-21", "record": "https://prices.openfoodfacts.org/prices/314977"}
+sour-cream:
+  other: {"size": 200, "price": 129, "product": "Schmand", "chain": "netto", "date": "2026-07-29", "record": "https://prices.openfoodfacts.org/prices/300941"}
+quark:
+  aldi: {"size": 500, "price": 99, "product": "Speisequark Magerstufe", "chain": "aldi", "date": "2025-12-13", "record": "https://prices.openfoodfacts.org/prices/172321"}
+  other: {"size": 500, "price": 119, "product": "Quarkcreme Magerstufe", "chain": "bayern", "date": "2026-09-17", "record": "https://prices.openfoodfacts.org/prices/331772"}
+yogurt:
+  lidl: {"size": 500, "price": 115, "product": "Bio Organic Cremiger Joghurt Mild (3,8% Fett)", "chain": "lidl", "date": "2025-12-29", "record": "https://prices.openfoodfacts.org/prices/175766"}
+  rewe: {"size": 1000, "price": 179, "product": "Joghurt mild", "chain": "rewe", "date": "2026-01-07", "record": "https://prices.openfoodfacts.org/prices/183120"}
+  edeka: {"size": 500, "price": 100, "product": "Joghurt mild", "chain": "edeka", "date": "2026-06-02", "record": "https://prices.openfoodfacts.org/prices/301686"}
+  other: {"size": 500, "price": 115, "product": "Bio Organic Cremiger Joghurt Mild (3,8% Fett)", "chain": "lidl", "date": "2025-12-29", "record": "https://prices.openfoodfacts.org/prices/175766"}
+cream-cheese:
+  lidl: {"size": 300, "price": 159, "product": "Frischkäse Der Sahnige", "chain": "lidl", "date": "2026-10-30", "record": "https://prices.openfoodfacts.org/prices/356704"}
+  rewe: {"size": 300, "price": 159, "product": "Frischkäse", "chain": "rewe", "date": "2026-09-25", "record": "https://prices.openfoodfacts.org/prices/335917"}
+  other: {"size": 300, "price": 159, "product": "Frischkäse", "chain": "rewe", "date": "2026-09-25", "record": "https://prices.openfoodfacts.org/prices/335917"}
+mozzarella:
+  rewe: {"size": 200, "price": 85, "product": "Mozarella", "chain": "rewe", "date": "2026-09-18", "record": "https://prices.openfoodfacts.org/prices/332499"}
+  other: {"size": 200, "price": 85, "product": "Mozarella", "chain": "rewe", "date": "2026-09-18", "record": "https://prices.openfoodfacts.org/prices/332499"}
+gouda:
+  other: {"size": 250, "price": 179, "product": "Gauda Leicht, gerieben", "chain": "bayern", "date": "2026-06-23", "record": "https://prices.openfoodfacts.org/prices/288397"}
+white-cheese:
+  aldi: {"size": 200, "price": 149, "product": "Hirtenkäse", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266581"}
+  lidl: {"size": 250, "price": 199, "product": "Hirtenkäse", "chain": "lidl", "date": "2025-08-27", "record": "https://prices.openfoodfacts.org/prices/136169"}
+  edeka: {"size": 250, "price": 189, "product": "Hirtenkäse", "chain": "edeka", "date": "2025-12-29", "record": "https://prices.openfoodfacts.org/prices/183368"}
+  other: {"size": 250, "price": 189, "product": "Hirtenkäse", "chain": "edeka", "date": "2025-12-29", "record": "https://prices.openfoodfacts.org/prices/183368"}
+halloumi:
+  aldi: {"size": 225, "price": 249, "product": "Halloumi", "chain": "aldi", "date": "2025-05-28", "record": "https://prices.openfoodfacts.org/prices/118144"}
+  other: {"size": 225, "price": 269, "product": "Halloumi", "chain": "bayern", "date": "2025-05-12", "record": "https://prices.openfoodfacts.org/prices/117029"}
+parmesan:
+  lidl: {"size": 200, "price": 495, "product": "Parmigiano Reggiani DOP", "chain": "lidl", "date": "2026-11-25", "record": "https://prices.openfoodfacts.org/prices/368786"}
+  rewe: {"size": 150, "price": 449, "product": "Parmigiano Reggiano DOP 30 mesi", "chain": "rewe", "date": "2025-08-29", "record": "https://prices.openfoodfacts.org/prices/136164"}
+  other: {"size": 200, "price": 499, "product": "Parmigiano Reggiano 24 Monate", "chain": "netto", "date": "2025-09-16", "record": "https://prices.openfoodfacts.org/prices/138422"}
+tofu:
+  rewe: {"size": 400, "price": 229, "product": "Tofu Natur", "chain": "rewe", "date": "2026-12-10", "record": "https://prices.openfoodfacts.org/prices/375644"}
+  other: {"size": 180, "price": 149, "product": "Tofu Natur", "chain": "hit", "date": "2026-08-19", "record": "https://prices.openfoodfacts.org/prices/314338"}
+smoked-tofu:
+  aldi: {"size": 360, "price": 229, "product": "Bio-Tofu Geräuchert", "chain": "aldi", "date": "2026-05-02", "record": "https://prices.openfoodfacts.org/prices/271056"}
+  rewe: {"size": 350, "price": 229, "product": "Räuchertofu", "chain": "rewe", "date": "2026-09-28", "record": "https://prices.openfoodfacts.org/prices/337201"}
+  edeka: {"size": 350, "price": 229, "product": "My Veggie Tofu geräuchert", "chain": "edeka", "date": "2026-05-18", "record": "https://prices.openfoodfacts.org/prices/276658"}
+  other: {"size": 350, "price": 229, "product": "Räuchertofu", "chain": "rewe", "date": "2026-09-28", "record": "https://prices.openfoodfacts.org/prices/337201"}
+spaetzle:
+  rewe: {"size": 500, "price": 169, "product": "eierspätzle", "chain": "rewe", "date": "2026-12-10", "record": "https://prices.openfoodfacts.org/prices/375643"}
+  edeka: {"size": 500, "price": 150, "product": "Unsere Heimat Frische Eierspätzle", "chain": "edeka", "date": "2025-11-15", "record": "https://prices.openfoodfacts.org/prices/163925"}
+  other: {"size": 500, "price": 189, "product": "Eierspätzle", "chain": "penny", "date": "2026-06-11", "record": "https://prices.openfoodfacts.org/prices/283017"}
+gnocchi:
+  other: {"size": 600, "price": 199, "product": "Gnocchi - Kartoffel", "chain": "bayern", "date": "2025-10-13", "record": "https://prices.openfoodfacts.org/prices/153146"}
+tarte-dough:
+  other: {"size": 340, "price": 249, "product": "Frische Flammkuchenböden", "chain": "bayern", "date": "2026-02-19", "record": "https://prices.openfoodfacts.org/prices/231119"}
+soy-drink:
+  rewe: {"size": 1000, "price": 95, "product": "Soja Drink", "chain": "rewe", "date": "2025-08-23", "record": "https://prices.openfoodfacts.org/prices/135645"}
+  other: {"size": 1000, "price": 95, "product": "Sojadrink Naturell", "chain": "netto", "date": "2025-11-15", "record": "https://prices.openfoodfacts.org/prices/164153"}
+oat-cream:
+  lidl: {"size": 250, "price": 85, "product": "Bio Hafer Creme Cuisine", "chain": "lidl", "date": "2026-09-25", "record": "https://prices.openfoodfacts.org/prices/335759"}
+  rewe: {"size": 200, "price": 75, "product": "Hafercreme Cuisine", "chain": "rewe", "date": "2026-09-04", "record": "https://prices.openfoodfacts.org/prices/326049"}
+  other: {"size": 200, "price": 75, "product": "Hafercreme Cuisine", "chain": "rewe", "date": "2026-09-04", "record": "https://prices.openfoodfacts.org/prices/326049"}
+spaghetti:
+  edeka: {"size": 500, "price": 77, "product": "Spaghetti Nº5", "chain": "edeka", "date": "2026-12-04", "record": "https://prices.openfoodfacts.org/prices/371979"}
+  other: {"size": 500, "price": 79, "product": "Spaghetti", "chain": "nahkauf", "date": "2025-07-11", "record": "https://prices.openfoodfacts.org/prices/125101"}
+wholegrain-pasta:
+  aldi: {"size": 500, "price": 85, "product": "Vollkorn Penne", "chain": "aldi", "date": "2025-10-04", "record": "https://prices.openfoodfacts.org/prices/145646"}
+  lidl: {"size": 500, "price": 85, "product": "bio vollkorn penne", "chain": "lidl", "date": "2026-09-16", "record": "https://prices.openfoodfacts.org/prices/332701"}
+  other: {"size": 500, "price": 85, "product": "bio vollkorn penne", "chain": "lidl", "date": "2026-09-16", "record": "https://prices.openfoodfacts.org/prices/332701"}
+rice:
+  other: {"size": 500, "price": 199, "product": "Müller's Mühle Langkorn-Reis", "chain": "kaufland", "date": "2025-08-01", "record": "https://prices.openfoodfacts.org/prices/129919"}
+couscous:
+  edeka: {"size": 500, "price": 279, "product": "Couscous fin", "chain": "edeka", "date": "2026-03-28", "record": "https://prices.openfoodfacts.org/prices/263289"}
+  other: {"size": 500, "price": 279, "product": "Couscous fin", "chain": "edeka", "date": "2026-03-28", "record": "https://prices.openfoodfacts.org/prices/263289"}
+polenta:
+  rewe: {"size": 500, "price": 249, "product": "Maisgrieß (Polenta)", "chain": "rewe", "date": "2026-02-26", "record": "https://prices.openfoodfacts.org/prices/232865"}
+  other: {"size": 500, "price": 249, "product": "Maisgrieß (Polenta)", "chain": "rewe", "date": "2026-02-26", "record": "https://prices.openfoodfacts.org/prices/232865"}
+rolled-oats:
+  rewe: {"size": 1000, "price": 129, "product": "XXL Haferflocken", "chain": "rewe", "date": "2025-09-13", "record": "https://prices.openfoodfacts.org/prices/137798"}
+  edeka: {"size": 500, "price": 69, "product": "Haferflocken extra zart", "chain": "edeka", "date": "2026-11-25", "record": "https://prices.openfoodfacts.org/prices/368645"}
+  other: {"size": 1000, "price": 129, "product": "XXL Haferflocken", "chain": "rewe", "date": "2025-09-13", "record": "https://prices.openfoodfacts.org/prices/137798"}
+flour:
+  rewe: {"size": 1000, "price": 59, "product": "Weizenmehl Type 405", "chain": "rewe", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/159988"}
+  other: {"size": 1000, "price": 59, "product": "Weizenmehl 405", "chain": "netto", "date": "2026-05-08", "record": "https://prices.openfoodfacts.org/prices/272606"}
+breadcrumbs:
+  other: {"size": 1000, "price": 159, "product": "Paniermehl", "chain": "netto", "date": "2024-12-09", "record": "https://prices.openfoodfacts.org/prices/60106"}
+cornstarch:
+  edeka: {"size": 400, "price": 89, "product": "Speisestärke", "chain": "edeka", "date": "2025-09-25", "record": "https://prices.openfoodfacts.org/prices/140886"}
+  other: {"size": 400, "price": 89, "product": "Speisestärke", "chain": "edeka", "date": "2025-09-25", "record": "https://prices.openfoodfacts.org/prices/140886"}
+red-lentils:
+  other: {"size": 500, "price": 119, "product": "ALDI BON-RI Rote Linsen", "chain": "bayern", "date": "2025-10-31", "record": "https://prices.openfoodfacts.org/prices/158041"}
+brown-lentils:
+  other: {"size": 500, "price": 119, "product": "Tellerlinsen", "chain": "bayern", "date": "2025-10-31", "record": "https://prices.openfoodfacts.org/prices/158038"}
+chickpeas:
+  aldi: {"size": 265, "price": 59, "product": "Kichererbsen", "chain": "aldi", "date": "2026-04-17", "record": "https://prices.openfoodfacts.org/prices/267829"}
+  rewe: {"size": 265, "price": 59, "product": "Kichererbsen", "chain": "rewe", "date": "2026-05-22", "record": "https://prices.openfoodfacts.org/prices/277414"}
+  other: {"size": 265, "price": 59, "product": "Kichererbsen", "chain": "rewe", "date": "2026-05-22", "record": "https://prices.openfoodfacts.org/prices/277414"}
+kidney-beans:
+  aldi: {"size": 255, "price": 69, "product": "Kidneybohnen", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266577"}
+  other: {"size": 255, "price": 69, "product": "Kidneybohnen", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266577"}
+white-beans:
+  rewe: {"size": 240, "price": 149, "product": "Weiße Riesenbohnen", "chain": "rewe", "date": "2026-10-01", "record": "https://prices.openfoodfacts.org/prices/337837"}
+  other: {"size": 240, "price": 149, "product": "Weiße Riesenbohnen", "chain": "rewe", "date": "2026-10-01", "record": "https://prices.openfoodfacts.org/prices/337837"}
+corn:
+  aldi: {"size": 340, "price": 89, "product": "Sonnenmais", "chain": "aldi", "date": "2026-05-27", "record": "https://prices.openfoodfacts.org/prices/278592"}
+  edeka: {"size": 265, "price": 89, "product": "Sonnenmais", "chain": "edeka", "date": "2026-06-18", "record": "https://prices.openfoodfacts.org/prices/290760"}
+  other: {"size": 265, "price": 89, "product": "Sonnenmais", "chain": "edeka", "date": "2026-06-18", "record": "https://prices.openfoodfacts.org/prices/290760"}
+sauerkraut:
+  edeka: {"size": 500, "price": 79, "product": "Sauerkraut", "chain": "edeka", "date": "2026-04-08", "record": "https://prices.openfoodfacts.org/prices/263213"}
+  other: {"size": 400, "price": 199, "product": "Mildes Sauerkraut", "chain": "kaufland", "date": "2025-08-01", "record": "https://prices.openfoodfacts.org/prices/130563"}
+olives:
+  other: {"size": 110, "price": 129, "product": "Spanische Schwarze Oliven, entsteint", "chain": "netto", "date": "2026-08-27", "record": "https://prices.openfoodfacts.org/prices/320822"}
+chopped-tomatoes:
+  aldi: {"size": 400, "price": 59, "product": "ALDI King's Crown Tomaten gehackt 400g 0.59€ 1kg 1.48€", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266578"}
+  rewe: {"size": 400, "price": 59, "product": "Gehackte Tomaten", "chain": "rewe", "date": "2026-04-03", "record": "https://prices.openfoodfacts.org/prices/258637"}
+  other: {"size": 400, "price": 59, "product": "ALDI King's Crown Tomaten gehackt 400g 0.59€ 1kg 1.48€", "chain": "aldi", "date": "2026-04-18", "record": "https://prices.openfoodfacts.org/prices/266578"}
+passata:
+  other: {"size": 500, "price": 69, "product": "Tomaten/Tetrapack passierte", "chain": "netto", "date": "2025-10-17", "record": "https://prices.openfoodfacts.org/prices/152234"}
+tomato-paste:
+  aldi: {"size": 200, "price": 95, "product": "Tomatenmark 3-fach konzentriert", "chain": "aldi", "date": "2026-03-07", "record": "https://prices.openfoodfacts.org/prices/239951"}
+  lidl: {"size": 200, "price": 95, "product": "Tomatenmark", "chain": "lidl", "date": "2026-08-20", "record": "https://prices.openfoodfacts.org/prices/314352"}
+  other: {"size": 200, "price": 95, "product": "Tomatenmark 3-fach konzentriert", "chain": "aldi", "date": "2026-03-07", "record": "https://prices.openfoodfacts.org/prices/239951"}
+coconut-milk:
+  aldi: {"size": 400, "price": 119, "product": "Kokosnussmilch Klassik", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163455"}
+  rewe: {"size": 400, "price": 119, "product": "Kokosmilch", "chain": "rewe", "date": "2026-10-23", "record": "https://prices.openfoodfacts.org/prices/356084"}
+  edeka: {"size": 400, "price": 149, "product": "Kokosnussmilch", "chain": "edeka", "date": "2026-09-19", "record": "https://prices.openfoodfacts.org/prices/332791"}
+  other: {"size": 400, "price": 119, "product": "Kokosmilch", "chain": "rewe", "date": "2026-10-23", "record": "https://prices.openfoodfacts.org/prices/356084"}
+vegetable-broth:
+  other: {"size": 126, "price": 139, "product": "Bio-Gemüsebrühe", "chain": "bayern", "date": "2025-08-18", "record": "https://prices.openfoodfacts.org/prices/135103"}
+soy-sauce:
+  rewe: {"size": 250, "price": 299, "product": "Sojasauce Bio", "chain": "rewe", "date": "2026-03-12", "record": "https://prices.openfoodfacts.org/prices/242591"}
+  other: {"size": 250, "price": 299, "product": "Sojasauce Bio", "chain": "rewe", "date": "2026-03-12", "record": "https://prices.openfoodfacts.org/prices/242591"}
+mustard:
+  aldi: {"size": 250, "price": 59, "product": "Delikatess Senf mittelscharf", "chain": "aldi", "date": "2026-04-17", "record": "https://prices.openfoodfacts.org/prices/267827"}
+  lidl: {"size": 265, "price": 59, "product": "Delikatess Senf", "chain": "lidl", "date": "2025-11-27", "record": "https://prices.openfoodfacts.org/prices/167826"}
+  other: {"size": 250, "price": 59, "product": "Delikatess Senf mittelscharf", "chain": "aldi", "date": "2026-04-17", "record": "https://prices.openfoodfacts.org/prices/267827"}
+vinegar:
+  other: {"size": 900, "price": 169, "product": "Altmeister Weinwürziger Essig", "chain": "bayern", "date": "2026-04-27", "record": "https://prices.openfoodfacts.org/prices/269536"}
+curry-paste:
+  rewe: {"size": 50, "price": 99, "product": "Masaman Curry Paste", "chain": "rewe", "date": "2026-10-28", "record": "https://prices.openfoodfacts.org/prices/356090"}
+  other: {"size": 50, "price": 99, "product": "Masaman Curry Paste", "chain": "rewe", "date": "2026-10-28", "record": "https://prices.openfoodfacts.org/prices/356090"}
+peanut-butter:
+  edeka: {"size": 350, "price": 175, "product": "Erdnusscreme creamy", "chain": "edeka", "date": "2026-11-11", "record": "https://prices.openfoodfacts.org/prices/361935"}
+  other: {"size": 340, "price": 175, "product": "Peanut Butter Crunchy", "chain": "bayern", "date": "2026-02-23", "record": "https://prices.openfoodfacts.org/prices/234241"}
+tahini:
+  lidl: {"size": 350, "price": 229, "product": "Tahini, Sesammus mit Honig", "chain": "lidl", "date": "2025-03-13", "record": "https://prices.openfoodfacts.org/prices/88528"}
+  other: {"size": 350, "price": 229, "product": "Tahini, Sesammus mit Honig", "chain": "lidl", "date": "2025-03-13", "record": "https://prices.openfoodfacts.org/prices/88528"}
+cashews:
+  edeka: {"size": 150, "price": 249, "product": "Cashewkerne", "chain": "edeka", "date": "2026-03-06", "record": "https://prices.openfoodfacts.org/prices/238856"}
+  other: {"size": 200, "price": 299, "product": "Cashewkerne naturbelassen", "chain": "bayern", "date": "2025-10-06", "record": "https://prices.openfoodfacts.org/prices/149725"}
+walnuts:
+  aldi: {"size": 200, "price": 219, "product": "Bio Walnusskerne", "chain": "aldi", "date": "2026-05-27", "record": "https://prices.openfoodfacts.org/prices/278603"}
+  rewe: {"size": 200, "price": 299, "product": "Walnusskerne", "chain": "rewe", "date": "2026-09-18", "record": "https://prices.openfoodfacts.org/prices/332500"}
+  edeka: {"size": 200, "price": 219, "product": "Bio-Walnusskerne", "chain": "edeka", "date": "2026-06-20", "record": "https://prices.openfoodfacts.org/prices/288135"}
+  other: {"size": 200, "price": 299, "product": "WALNUSS-KERNE", "chain": "kaufland", "date": "2026-03-19", "record": "https://prices.openfoodfacts.org/prices/248974"}
+almonds:
+  aldi: {"size": 200, "price": 229, "product": "Mandeln, ganz", "chain": "aldi", "date": "2026-10-22", "record": "https://prices.openfoodfacts.org/prices/356585"}
+  rewe: {"size": 200, "price": 299, "product": "Mandeln", "chain": "rewe", "date": "2026-01-12", "record": "https://prices.openfoodfacts.org/prices/184854"}
+  other: {"size": 200, "price": 299, "product": "Mandeln", "chain": "rewe", "date": "2026-01-12", "record": "https://prices.openfoodfacts.org/prices/184854"}
+hazelnuts:
+  aldi: {"size": 200, "price": 299, "product": "Haselnusskerne geröstet, ungesalzen", "chain": "aldi", "date": "2024-04-15", "record": "https://prices.openfoodfacts.org/prices/18380"}
+  edeka: {"size": 200, "price": 299, "product": "Haselnusskerne", "chain": "edeka", "date": "2024-01-03", "record": "https://prices.openfoodfacts.org/prices/131253"}
+  other: {"size": 200, "price": 299, "product": "Haselnusskerne geröstet, ungesalzen", "chain": "aldi", "date": "2024-04-15", "record": "https://prices.openfoodfacts.org/prices/18380"}
+sunflower-seeds:
+  other: {"size": 400, "price": 119, "product": "Sonnenblumenkerne", "chain": "kaufland", "date": "2026-08-11", "record": "https://prices.openfoodfacts.org/prices/307710"}
+soy-mince:
+  rewe: {"size": 150, "price": 185, "product": "Soja Schnetzel", "chain": "rewe", "date": "2026-12-17", "record": "https://prices.openfoodfacts.org/prices/379448"}
+  other: {"size": 150, "price": 185, "product": "Soja Schnetzel", "chain": "rewe", "date": "2026-12-17", "record": "https://prices.openfoodfacts.org/prices/379448"}
+honey:
+  aldi: {"size": 500, "price": 269, "product": "Blütenhonig mild", "chain": "aldi", "date": "2026-04-08", "record": "https://prices.openfoodfacts.org/prices/264420"}
+  edeka: {"size": 500, "price": 245, "product": "Blütenhonig Flüssig", "chain": "edeka", "date": "2025-08-29", "record": "https://prices.openfoodfacts.org/prices/136086"}
+  other: {"size": 500, "price": 269, "product": "Blütenhonig mild", "chain": "aldi", "date": "2026-04-08", "record": "https://prices.openfoodfacts.org/prices/264420"}
+wheat-tortilla:
+  other: {"size": 6, "price": 119, "product": "Tortilla-Wraps aus Weizenmehl", "chain": "bayern", "date": "2026-02-16", "record": "https://prices.openfoodfacts.org/prices/231036"}
+burger-bun:
+  aldi: {"size": 4, "price": 99, "product": "Hamburger-Brötchen mit Sesam XXL", "chain": "aldi", "date": "2026-12-18", "record": "https://prices.openfoodfacts.org/prices/381123"}
+  other: {"size": 4, "price": 99, "product": "Hamburger-Brötchen mit Sesam XXL", "chain": "aldi", "date": "2026-12-18", "record": "https://prices.openfoodfacts.org/prices/381123"}
+wholegrain-bread:
+  lidl: {"size": 500, "price": 89, "product": "Roggenvollkornbrot", "chain": "lidl", "date": "2026-07-08", "record": "https://prices.openfoodfacts.org/prices/292527"}
+  other: {"size": 1000, "price": 249, "product": "Vollkornbrot", "chain": "famila", "date": "2026-12-16", "record": "https://prices.openfoodfacts.org/prices/378925"}
+spinach-frozen:
+  rewe: {"size": 450, "price": 249, "product": "Bio Blattspinat", "chain": "rewe", "date": "2026-12-21", "record": "https://prices.openfoodfacts.org/prices/380849"}
+  other: {"size": 450, "price": 249, "product": "Bio Blattspinat", "chain": "rewe", "date": "2026-12-21", "record": "https://prices.openfoodfacts.org/prices/380849"}
+peas-frozen:
+  other: {"size": 500, "price": 219, "product": "Grüne Erbsen", "chain": "bayern", "date": "2025-02-17", "record": "https://prices.openfoodfacts.org/prices/81118"}
+green-beans-frozen:
+  aldi: {"size": 455, "price": 119, "product": "Brechbohnen", "chain": "aldi", "date": "2025-08-18", "record": "https://prices.openfoodfacts.org/prices/133165"}
+  edeka: {"size": 455, "price": 119, "product": "Brechbohnen", "chain": "edeka", "date": "2025-12-12", "record": "https://prices.openfoodfacts.org/prices/171811"}
+  other: {"size": 455, "price": 119, "product": "Brechbohnen", "chain": "aldi", "date": "2025-08-18", "record": "https://prices.openfoodfacts.org/prices/133165"}
+salt:
+  other: {"size": 500, "price": 69, "product": "Jodsalz", "chain": "kaufland", "date": "2026-10-10", "record": "https://prices.openfoodfacts.org/prices/343663"}
+pepper:
+  aldi: {"size": 50, "price": 79, "product": "Pfeffer schwarz", "chain": "aldi", "date": "2024-06-17", "record": "https://prices.openfoodfacts.org/prices/28595"}
+  other: {"size": 50, "price": 79, "product": "Pfeffer schwarz", "chain": "aldi", "date": "2024-06-17", "record": "https://prices.openfoodfacts.org/prices/28595"}
+rapeseed-oil:
+  aldi: {"size": 1000, "price": 149, "product": "Reines Rapsöl", "chain": "aldi", "date": "2025-11-13", "record": "https://prices.openfoodfacts.org/prices/163464"}
+  other: {"size": 1000, "price": 149, "product": "Rapsöl", "chain": "netto", "date": "2026-03-16", "record": "https://prices.openfoodfacts.org/prices/245159"}
+olive-oil:
+  aldi: {"size": 1000, "price": 799, "product": "Natives Olivenöl Extra", "chain": "aldi", "date": "2026-05-27", "record": "https://prices.openfoodfacts.org/prices/278585"}
+  rewe: {"size": 750, "price": 695, "product": "Natives Olivenöl Extra", "chain": "rewe", "date": "2025-09-06", "record": "https://prices.openfoodfacts.org/prices/137083"}
+  edeka: {"size": 750, "price": 599, "product": "Olivenöl Extra Natives", "chain": "edeka", "date": "2025-12-12", "record": "https://prices.openfoodfacts.org/prices/171814"}
+  other: {"size": 750, "price": 695, "product": "Natives Olivenöl Extra", "chain": "rewe", "date": "2025-09-06", "record": "https://prices.openfoodfacts.org/prices/137083"}
+sugar:
+  rewe: {"size": 1000, "price": 99, "product": "Raffinade Zucker", "chain": "rewe", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/159989"}
+  other: {"size": 1000, "price": 99, "product": "Raffinade Zucker", "chain": "rewe", "date": "2025-11-08", "record": "https://prices.openfoodfacts.org/prices/159989"}
+paprika-powder:
+  lidl: {"size": 50, "price": 85, "product": "Paprikapulver", "chain": "lidl", "date": "2025-12-22", "record": "https://prices.openfoodfacts.org/prices/174756"}
+  rewe: {"size": 39, "price": 199, "product": "Paprika edelsüß gemahlen", "chain": "rewe", "date": "2026-06-27", "record": "https://prices.openfoodfacts.org/prices/289149"}
+  other: {"size": 39, "price": 199, "product": "Paprika edelsüß gemahlen", "chain": "rewe", "date": "2026-06-27", "record": "https://prices.openfoodfacts.org/prices/289149"}
+curry-powder:
+  other: {"size": 39, "price": 199, "product": "Paprika edelsüß gemahlen", "chain": "rewe", "date": "2026-06-27", "record": "https://prices.openfoodfacts.org/prices/289149", "similarTo": "paprika-powder"}
+cumin:
+  other: {"size": 50, "price": 85, "product": "Kümmel, ganz", "chain": "netto", "date": "2025-08-13", "record": "https://prices.openfoodfacts.org/prices/131926", "similarTo": "caraway"}
+caraway:
+  other: {"size": 50, "price": 85, "product": "Kümmel, ganz", "chain": "netto", "date": "2025-08-13", "record": "https://prices.openfoodfacts.org/prices/131926"}
+oregano:
+  other: {"size": 30, "price": 249, "product": "Chiliflocken", "chain": "rewe", "date": "2026-04-28", "record": "https://prices.openfoodfacts.org/prices/270942", "similarTo": "chili-flakes"}
+chili-flakes:
+  lidl: {"size": 40, "price": 85, "product": "Chiliflocken", "chain": "lidl", "date": "2026-10-05", "record": "https://prices.openfoodfacts.org/prices/342548"}
+  rewe: {"size": 30, "price": 249, "product": "Chiliflocken", "chain": "rewe", "date": "2026-04-28", "record": "https://prices.openfoodfacts.org/prices/270942"}
+  other: {"size": 30, "price": 249, "product": "Chiliflocken", "chain": "rewe", "date": "2026-04-28", "record": "https://prices.openfoodfacts.org/prices/270942"}
+nutmeg:
+  other: {"size": 50, "price": 279, "product": "Muskatnuss gemahlen", "chain": "netto", "date": "2025-08-13", "record": "https://prices.openfoodfacts.org/prices/131927"}
